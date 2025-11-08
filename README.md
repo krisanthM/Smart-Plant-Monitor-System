@@ -73,6 +73,7 @@
 * Refer to the LICENSE file for full details.
 
 ---
+Watch the project demonstration on LinkedIn: https://www.linkedin.com/posts/krisanth_smart-plant-monitoring-system-by-krisanth-activity-7344639278146068481-lBKU?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFLkZP8B8ve2F-aCu0sK-CnRrGit7FQPFEE
 
 ### 📬 Contact
 
